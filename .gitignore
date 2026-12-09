@@ -1,0 +1,6 @@
+# Lo genera recetas_grocy.py desde Grocy, o es estado del servidor
+config/pantry.conf
+config/aisle.conf
+.shopping*
+*.bak*
+*.tmp
