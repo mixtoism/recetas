@@ -1,0 +1,53 @@
+# Valores nutricionales para calcular las macros de las recetas.
+#
+# Sólo hacen falta los ingredientes que NO están en Grocy: si un producto de Grocy
+# tiene «kcal / 100 g», se usa el de Grocy y de aquí sólo se cogen los pesos.
+#
+# kcal, proteinas, hidratos, grasas: por 100 g de la parte comestible, en crudo.
+# Cualquier otra clave es lo que pesa una unidad de receta, en gramos:
+#   pieza = un ingrediente sin unidad (@puerro{1}); diente, cabeza, rama, hoja…
+#   También sirve para corregir una cucharada (perejil picado: 4 g, no 15).
+# El nombre vale en singular o en plural. Valores aproximados (BEDCA / USDA).
+#
+# Lo lee /config/compra/recetas_grocy.py cada 2 min y escribe en la cabecera
+# de cada receta kcal, proteínas, hidratos y grasas por ración. Para poner las
+# macros a mano en una receta: «macros: a mano» en su cabecera.
+
+# --- Carnes ---
+"costilla de cerdo"            = { kcal = 250, proteinas = 17, hidratos = 0, grasas = 20 }
+"panceta"                      = { kcal = 518, proteinas = 9, hidratos = 0, grasas = 53 }
+"tocino"                       = { kcal = 670, proteinas = 8, hidratos = 0, grasas = 70 }
+"carne picada"                 = { kcal = 250, proteinas = 17, hidratos = 0, grasas = 20 }
+"carne de ternera para cocido" = { kcal = 160, proteinas = 20, hidratos = 0, grasas = 9 }
+"pollo troceado"               = { kcal = 190, proteinas = 18, hidratos = 0, grasas = 13 }
+"muslos de pollo"              = { kcal = 190, proteinas = 17, hidratos = 0, grasas = 13, pieza = 110 }
+"conejo troceado"              = { kcal = 136, proteinas = 21, hidratos = 0, grasas = 5.5 }
+"morcillas"                    = { pieza = 100 }  # macros en Grocy
+"morcillas de cebolla"         = { kcal = 290, proteinas = 11, hidratos = 8, grasas = 24, pieza = 100 }
+# Sólo dan sabor al caldo: no se comen.
+"hueso de jamón"               = { kcal = 0, proteinas = 0, hidratos = 0, grasas = 0, pieza = 1 }
+"carcasa de pollo"             = { kcal = 0, proteinas = 0, hidratos = 0, grasas = 0, pieza = 1 }
+"caldo de cocido"              = { kcal = 15, proteinas = 1.5, hidratos = 0.5, grasas = 0.8 }
+
+# --- Verduras y legumbres ---
+"ajo"           = { kcal = 149, proteinas = 6.4, hidratos = 33, grasas = 0.5, diente = 5, cabeza = 50 }
+"garrofó"       = { kcal = 113, proteinas = 6.8, hidratos = 20, grasas = 0.9 }
+"puerro"        = { kcal = 61, proteinas = 1.5, hidratos = 14, grasas = 0.3, pieza = 120 }
+"apio"          = { kcal = 16, proteinas = 0.7, hidratos = 3, grasas = 0.2, rama = 40, pieza = 40 }
+"col"           = { kcal = 25, proteinas = 1.3, hidratos = 5.8, grasas = 0.1, hoja = 30 }
+"chirivía"      = { kcal = 75, proteinas = 1.2, hidratos = 18, grasas = 0.3, pieza = 150 }
+"nabo"          = { kcal = 28, proteinas = 0.9, hidratos = 6.4, grasas = 0.1, pieza = 150 }
+"perejil"       = { kcal = 36, proteinas = 3, hidratos = 6, grasas = 0.8, cucharada = 4 }
+
+# --- Despensa ---
+"arroz basmati" = { kcal = 350, proteinas = 8, hidratos = 78, grasas = 0.6 }
+"pan rallado"   = { kcal = 395, proteinas = 13, hidratos = 72, grasas = 5 }
+"leche de coco" = { kcal = 197, proteinas = 2, hidratos = 3, grasas = 20 }
+"piñones"       = { kcal = 673, proteinas = 14, hidratos = 13, grasas = 68 }
+
+# --- Especias (una cucharadita de especia molida pesa unos 2-3 g) ---
+"pimentón"       = { kcal = 282, proteinas = 14, hidratos = 54, grasas = 13, cucharadita = 2.3 }
+"comino"         = { kcal = 375, proteinas = 18, hidratos = 44, grasas = 22, cucharadita = 2 }
+"curry en polvo" = { kcal = 325, proteinas = 14, hidratos = 56, grasas = 14, cucharadita = 2 }
+"azafrán"        = { kcal = 0, proteinas = 0, hidratos = 0, grasas = 0, pizca = 0 }
+"romero"         = { kcal = 0, proteinas = 0, hidratos = 0, grasas = 0, ramita = 0 }
